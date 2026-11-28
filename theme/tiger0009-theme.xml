@@ -187,6 +187,10 @@ button,input,textarea{font-family:inherit}
 .ad-slot{margin:var(--space-3) 0;text-align:center}
 .ad-slot .ad-label{display:block;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--color-text-muted);margin-bottom:6px}
 .ad-slot .ad-box{min-height:90px;background:var(--color-surface);border:1px dashed var(--color-border);border-radius:var(--radius-md);display:flex;align-items:center;justify-content:center;color:var(--color-text-muted);font-size:13px}
+/* Blogger's built-in native post-sharing widget renders oversized/unstyled
+   with this fully custom theme; hide it (the site already has its own
+   sized social icons in the top bar and sidebar). */
+.sharing,.sharing-button,#sharing-popup,.post-share-buttons,[class*="sharing-"]{display:none!important}
 
 /* ==================== Layout ==================== */
 .page-body{padding:var(--space-4) 0}
