@@ -339,13 +339,6 @@ button,input,textarea{font-family:inherit}
   </b:if>
 </div>
 
-<div class='container'>
-  <div class='ad-slot'>
-    <span class='ad-label'>Advertisement</span>
-    <div class='ad-box'>Ad space reserved (place AdSense leaderboard unit here after approval)</div>
-  </div>
-</div>
-
 <div class='page-body container'>
   <div class='layout-grid'>
 
@@ -397,14 +390,6 @@ button,input,textarea{font-family:inherit}
         </b:widget-settings>
       </b:widget>
 
-      <b:widget id='HTML4' locked='false' title='Sidebar ad' type='HTML' version='2'>
-      <b:includable id='main'>
-        <div class='ad-slot'>
-          <span class='ad-label'>Advertisement</span>
-          <div class='ad-box'>Ad space reserved (place AdSense unit here after approval)</div>
-        </div>
-      </b:includable>
-      </b:widget>
     </b:section>
 
   </div>
